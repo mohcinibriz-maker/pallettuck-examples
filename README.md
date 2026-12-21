@@ -13,6 +13,8 @@ The 48 × 40 in pallet is 6 in tall and weighs 45 lb. Maximum loaded height is 6
 
 **Try a real constraint.** Change the loaded height limit to 59 in. The shorter carton now fits only four layers. Check actual tolerances, padding, compression, stability, pallet ratings and carrier limits before using either layout.
 
+<a href="https://pallettuck.vercel.app/?utm_source=github&amp;utm_medium=example&amp;utm_campaign=free_launch"><img src="example.png" alt="Four layers at 11 inches versus five layers at 10.8 inches. Click to try this example." width="440"></a>
+
 ## Compare your own options in a browser
 
 1. Download [carton-options.csv](carton-options.csv) and open the [batch planner](https://pallettuck.vercel.app/?utm_source=github&utm_medium=example&utm_campaign=free_launch#batch).
